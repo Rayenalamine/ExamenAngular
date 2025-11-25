@@ -1,0 +1,22 @@
+<mat-toolbar color="primary">
+  <span>Examen TP</span>
+  
+  <nav style="margin-left: 20px;">
+    <a mat-button routerLink="/accueil" routerLinkActive="active">Accueil</a>
+    <a mat-button routerLink="/connexion" routerLinkActive="active">Connexion</a>
+    <a mat-button routerLink="/inscription" routerLinkActive="active">Inscription</a>
+  </nav>
+
+  <span></span>
+  <button mat-raised-button color="warn">Déconnexion</button>
+</mat-toolbar>
+
+<router-outlet></router-outlet>
+<mat-grid-list>
+<mat-grid-tile-header>
+<p>C'est la page d'accueil par Rayen</p>
+</mat-grid-tile-header>
+<mat-grid-tile-footer>
+<p>Continue vers les autres pages pour plus des discouvers</p>
+</mat-grid-tile-footer>
+</mat-grid-list>
